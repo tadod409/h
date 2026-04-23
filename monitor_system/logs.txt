@@ -1,0 +1,19 @@
+[2026-04-23 03:50:00] {"url":"TEST_PASSWORD_123"}{"type": "device", "device_id": "f9a881c4-dcea-4fba-b27c-734a9a5c0017", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:57:48"}
+{"type": "device", "device_id": "f9a881c4-dcea-4fba-b27c-734a9a5c0017", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:57:51"}
+{"type": "device", "device_id": "f9a881c4-dcea-4fba-b27c-734a9a5c0017", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:57:52"}
+{"type": "device", "device_id": "f9a881c4-dcea-4fba-b27c-734a9a5c0017", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:59:02"}
+{"type": "history", "device_id": "f9a881c4-dcea-4fba-b27c-734a9a5c0017", "url": "https://www.google.com/", "title": "Google", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:59:03"}
+{"type": "device", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:59:25"}
+{"type": "history", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://egylms.arabou.edu.kw/", "title": "الرئيسية | نظام إدارة التعلم في مصر", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:59:37"}
+{"type": "log", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://egylms.arabou.edu.kw/", "captured_data": {"username": "24510062", "password": "AbSHh.509"}, "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:59:38"}
+{"type": "history", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://egylms.arabou.edu.kw/", "title": "Home | LMS_Egypt", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 04:59:39"}
+{"type": "device", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:00:25"}
+{"type": "device", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:01:25"}
+{"type": "device", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:02:25"}
+{"type": "device", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:03:25"}
+{"type": "history", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://github.com/", "title": "جيت هاب", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:04:01"}
+{"type": "history", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://github.com/new", "title": "مستودع جديد", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:04:03"}
+{"type": "log", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://github.com/new", "captured_data": {"repository-name-input": "h"}, "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:04:22"}
+{"type": "history", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://github.com/tadod409/h", "title": "tadod409/h", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:04:24"}
+{"type": "device", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "ip_address": "156.195.125.31", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:04:25"}
+{"type": "history", "device_id": "49587f4c-151b-4ccf-b117-f3ee5e4e15d7", "url": "https://github.com/tadod409/h/upload", "title": "tadod409/h", "server_ip": "127.0.0.1", "timestamp": "2026-04-23 05:04:26"}
